@@ -1,0 +1,434 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Gravitas+One&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Gravitas+One&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root{
+    --verde-oliva:#4A5D23;
+    --creme:#F5F1E8;
+    --marrom-terroso:#8B5E3C;
+    --bordo:#6B1F2B;
+
+    --fonte-titulo: "Playfair Display", serif;
+    --fonte-texto: "Lato", sans-serif;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--creme);
+}
+
+header{
+    background-color: var(--creme);
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Alinha os itens do menu à esquerda ficará (Meu Site) e direita ficará (menu) */
+    align-items: center;
+}
+
+header > h1 {
+    font-family: var(--fonte-titulo);
+    color: var(--bordo);
+    font-size: 80px;
+    margin-top: 20px;
+    margin-left: 60px;
+}
+
+nav{
+    margin-right: 60px;
+}
+
+nav a{
+    color: var(--verde-oliva);
+    font-size: 20px;
+    font-family: var(--fonte-texto);
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav a:hover{
+    background-color: #4A5D23;
+    color: var(--creme);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+main{
+    padding: 40px 80px;
+    margin-top: 40px;
+    font-family: var(--fonte-texto);
+    color: var(--marrom-terroso);
+    line-height: 1.6;
+}
+
+.sobre-container{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    max-width: 1400px;
+}
+
+.sobre-container img {
+    max-width: 500px;        /* tamanho máximo da imagem (evitar que fique gigante em telas grandes)*/
+    width: 100%;             /* responsivo dentro do limite */
+    height: auto;            /* mantém proporção */
+    border-radius: 5px;      /* opcional, deixa a imagem com as bordas arredondada */
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.600); /* sombra leve para destacar a imagem */
+    margin-left: 80px;
+    
+}
+
+.sobre-texto{
+    flex: 1;
+}
+
+.sobre-texto h2{
+    font-family: var(--fonte-titulo);
+    color: var(--bordo);
+    font-size: 40px;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p{
+    max-width: 700px;
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 60px;
+}
+
+.sobre-container02{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    max-width: 1400px;
+}
+
+.sobre-container02 img.img02{
+    max-width: 500px;
+    width: 100%;             /* responsivo dentro do limite */
+    height: auto;            /* mantém proporção */
+    border-radius: 5px;      /* opcional, deixa a imagem com as bordas arredondada */
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.600); /* sombra leve para destacar a imagem */
+    margin-right: 80px;
+}
+
+.sobre-texto02{
+    flex: 1;
+}
+
+.sobre-texto02 h2{
+    font-family: var(--fonte-titulo);
+    color: var(--bordo);
+    font-size: 40px;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+.sobre-texto02 p{
+    max-width: 700px;
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 60px;
+}
+
+.div-cardapio h2{
+    text-align: center;
+    font-family: var(--fonte-titulo);
+    color: var(--bordo);
+    font-size: 40px;
+}
+
+.div-cardapio p{
+    text-align: center;
+    font-size: 20px;
+    font-family: var(--fonte-texto);
+    color: var(--marrom-terroso);
+}
+
+.div-cardapio h3{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.div-cardapio a{
+    text-decoration: none;
+    color: var(--creme);
+    font-size: 22px;
+    font-family: var(--fonte-texto);
+    padding: 10px;
+    background-color: var(--verde-oliva);
+    border-radius: 5px;
+}
+
+.div-cardapio a:hover{
+    background-color: var(--bordo);
+    color: var(--creme);
+    text-decoration: none;
+}
+
+.div-cardapio02{
+    background-color: #8B5E3C;
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-bottom: 100px;
+    padding-bottom: 50px;
+    border-radius: 15px;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.div-cardapio02 h2{
+    color: var(--creme);
+    text-align: center;
+    font-family: var(--fonte-titulo);
+    font-size: 60px;
+    padding-top: 20px;
+    margin-bottom: 20px;
+}
+
+.div-cardapio02 ul{
+    list-style-type: none;
+    color: var(--creme);
+    text-align: center;
+    font-family: var(--fonte-texto);
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.div-cardapio02 ul li{
+    margin-bottom: 30px;
+}
+
+.div-cardapio02 ul li p{
+    margin-top: 5px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.div-cardapio02 a{
+    text-decoration: none;
+    background-color: var(--creme);
+    color: var(--verde-oliva);
+    font-size: 20px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.div-cardapio02 a:hover{
+    background-color: var(--verde-oliva);
+    color: var(--creme);
+    text-decoration: none;
+}
+
+.sobre-chefs h2{
+    font-family: var(--fonte-titulo);
+    color: var(--bordo);
+    font-size: 40px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.sobre-chefs p{
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: center;
+    max-width: 1500px;
+}
+
+.chef-container{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.chef-container img{
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.600);
+}
+
+.chef-texto {
+    flex : 1;
+    text-align: justify;
+}
+
+.chef-texto h2{
+    font-family: var(--fonte-titulo);
+    color: var(--bordo);
+    font-size: 30px;
+}
+
+.chef-texto p{
+    font-size: 20px;
+    line-height: 1.6;
+    margin-top: 10px;
+    max-width: 1000px;
+}
+
+
+.chef-container02{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.chef-container02 img{
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.600);
+}
+
+.chef-texto02 {
+    flex : 1;
+    text-align: justify;
+}
+
+.chef-texto02 h2{
+    font-family: var(--fonte-titulo);
+    color: var(--bordo);
+    font-size: 30px;
+}
+
+.chef-texto02 p{
+    font-size: 20px;
+    line-height: 1.6;
+    margin-top: 10px;
+    max-width: 1000px;
+}
+
+.reservas {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f8f5f2;
+    border-radius: 15px;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.5);
+    font-family: 'Lato', sans-serif;
+}
+
+.reservas h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.reservas p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-reserva {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-reserva label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.form-reserva input,
+.form-reserva select,
+.form-reserva textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.form-reserva textarea {
+    resize: none;
+}
+
+.politica {
+    font-size: 12px;
+    margin-top: 15px;
+    color: #555;
+}
+
+.form-reserva button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #8c4a2f;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.form-reserva button:hover {
+    background-color: #6f3823;
+}
+
+.confirmacao {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #f8f5f2;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.confirmacao h2 {
+    margin-bottom: 20px;
+    color: #8c4a2f;
+}
+
+.confirmacao p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #444;
+    line-height: 1.6;
+}
+
+.btn-voltar {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #8c4a2f;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover {
+    background-color: #6f3823;
+}
+
+
+footer{
+    background-color: var(--verde-oliva);
+    padding: 10px;
+    color: var(--creme);
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.texto-rodape p{
+    font-size: 14px;
+    font-family: var(--fonte-texto);
+}
